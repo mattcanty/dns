@@ -15,6 +15,11 @@ D("rainclock.live", NON_REG, DnsProvider(R53),
 )
 
 D("cantytech.uk", NON_REG, DnsProvider(R53),
+  NS("sites", "ns-1029.awsdns-00.org."),
+  NS("sites", "ns-1806.awsdns-33.co.uk."),
+  NS("sites", "ns-22.awsdns-02.com."),
+  NS("sites", "ns-800.awsdns-36.net."),
+  
   A("@", "75.2.60.5"),
   CNAME("www", "cantytech-website.netlify.app."),
   TXT("@", "MS=ms90388191"),
